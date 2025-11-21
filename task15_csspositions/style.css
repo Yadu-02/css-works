@@ -1,0 +1,17 @@
+.fixed
+{
+    width: 275px;
+    height: 200px;
+    background-color: aquamarine;
+    position: fixed;
+    top: 35vh;
+    right: 35vw;
+}
+.sticky
+{
+    width: 80%;
+    height:100px;
+    background-color: aqua;
+    position: sticky;
+    top: 0;
+}

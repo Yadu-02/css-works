@@ -1,0 +1,107 @@
+*
+{
+    margin: 0;
+}
+body
+{
+    background-color: #1E1E1E;
+}
+/* 6EB4C6 */
+.container  
+{
+    width: 100%;
+}
+nav{
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: small;
+}
+.banner
+{
+    background-color:#2A66A4 ;
+    padding: 30px;
+    height: 300px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.stripe
+{
+    height: 600px;
+    width: 100px;
+    background-color:rgb(251, 253, 255);
+    position: absolute;
+    top: -100px;
+    right: 500px;
+    transform: rotate( 30deg);
+
+}
+.details
+{
+    color: rgb(182, 188, 255);
+    position: absolute;
+    bottom: 40px;
+    width: 40%;
+}
+.details h1{
+    margin-bottom: 30px;
+}
+.banner img
+{
+    position: absolute;
+    top: -300px;
+    right: -250px;
+    transform: rotate( 30deg);
+}
+.nav2
+{
+    width: 300px;
+    display: flex;
+    justify-content: space-between;
+}
+.products
+{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.procards
+{
+    width: 90%;
+    height: 200px;
+    background-color: #2A66A4;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+.cards
+{
+    border-radius: 20px;
+}
+.card1
+{
+    width:42%;
+    height: 180PX;
+    background-color:aliceblue;
+}
+.card2
+{
+    width: 27%;
+    height: 180px;
+    background-color: aqua;
+}
+.card3
+{
+    width: 27%;
+    height: 180px;
+    background-color: rgb(95, 187, 187);
+}

@@ -1,0 +1,32 @@
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+.parent
+{
+    width: 400px;
+    height: 400px;
+    background-color:antiquewhite;
+    position: relative;
+}
+.child
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    width: 150px;
+    height: 150px;
+    background-color: aquamarine;
+    position: absolute;
+    right: 100%;
+    TOP: 100%;
+    /* top: 100%;
+    left: 100%; */
+    /* bottom: 0;
+    right: 0;*/
+    /* transform: translate(-50%,-50%);  */
+    transform: translate(50%,-50%); 
+
+}

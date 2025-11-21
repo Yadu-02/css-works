@@ -1,0 +1,36 @@
+.flex-container
+{
+    background-color: bisque;
+    width: 75%;
+    min-height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+.flex-item  
+{
+    background-color:aquamarine;
+    width: 30%;
+    height: 150px;
+    border: 1px solid white;
+    overflow: hidden;
+
+}
+@media(max-width:500px){
+    .flex-container{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+    .flex-item
+    {
+        width: 75%;
+
+        
+    }
+}
+img{
+    width: 100%;
+}

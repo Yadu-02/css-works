@@ -1,0 +1,24 @@
+
+
+.grid-container{
+
+    width: 75%;
+    height: 400px;
+
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 3px;
+    padding: 3px;
+
+    
+}
+
+.grid-item{
+    /* background-color: violet; */
+    /* background-image: linear-gradient( 107.4deg,  rgba(255,242,239,1) 11.1%, rgba(255,219,182,1) 37.5%, rgba(247,165,165,1) 54.3%, rgba(26,42,79,1) 84.3% ); */
+    /* background-image: radial-gradient( circle farthest-corner at 3.2% 49.6%,  rgba(80,12,139,0.87) 0%, rgba(161,10,144,0.72) 83.6% ); */
+    background-image: radial-gradient( circle farthest-corner at 3.2% 49.6%,  rgba(80,12,139,0.87) 0%, rgba(161,10,144,0.72) 83.6% );
+}

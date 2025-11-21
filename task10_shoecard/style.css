@@ -1,0 +1,91 @@
+body
+{
+    background-color: #DFC9CC;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+.card
+{
+    width: 800px;
+    min-height: 300px;
+    background-color: #FFFFFF;
+    padding: 10px 30px ;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px #ad8a8e;
+
+}
+.card-body
+{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.shoe-size
+{
+    width: 50%;
+    min-height: 100px;
+    margin-top: 42px;
+    padding: 30px;
+    
+
+}
+.card-content  
+{
+    width: 50%;
+    padding: 30px;
+}
+.sizes
+{
+    display: flex;
+    justify-content: space-evenly;
+}
+.size-num
+{
+    border: 3px solid #DFC9CC;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.shoe-size img
+{
+    width: 100%;
+}
+.shoe-size h4
+{   
+    margin-top: 55px;
+    color: #d19e9b;
+    font-weight: 500;
+}
+.card-content button
+{
+    padding: 15px 25px;
+    letter-spacing: 1.5px;
+    color: white;
+    border: none;
+    background-color: #d19e9b;
+    border-radius: 2px;
+    font-size: large;
+    
+
+}
+.card-content h5
+{
+    font-weight: 600;
+    color: #d19e9b;
+}
+.price
+{
+    color: #d19e9b;
+    font-weight: 300;
+}
+.card-content p
+{
+    font-size: large;
+    font-weight: 500;
+    letter-spacing: 1px;
+    line-height: 25px;
+}

@@ -1,0 +1,35 @@
+.text-right
+{
+    text-align:right;
+    
+}
+.text-left
+{
+    text-align: left;
+}
+.text-col
+{
+    color: greenyellow;
+}
+.text-head
+{
+    background-color: rgb(255, 98, 98);
+
+    
+}
+.text-back
+{
+    background-color: rgb(206, 206, 206);
+}
+.text-bg
+{
+    background-color: rgb(174, 194, 242);
+}
+.text-main
+{
+    color: blueviolet;
+}
+.text-idea
+{
+    background-color: rgb(226, 159, 170);
+}

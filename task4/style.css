@@ -1,0 +1,23 @@
+.box-model
+{
+    height: 100px;
+    width: 200px;
+    background-color: aquamarine;
+    margin-top: 20px;
+    border: 1px black solid;
+    border-radius: 10px;
+    text-align: center;
+}
+.box1
+{
+    margin-left:20px;
+}
+.box2
+{
+    margin-left: 43%;
+
+}
+.box3
+{
+    margin-left: 85%;
+}

@@ -1,0 +1,32 @@
+.head
+{
+    background-color:bisque ;
+    width: 175px;
+    height: 100px;
+    border: 2px black solid;
+    text-align: center;
+    border-radius: 50%;
+    
+}
+.body
+{
+    background-color: rgb(238, 135, 0);
+    width: 175px;
+    height: 275px;
+    border: 2px black solid;
+    text-align: center;
+}
+.hand
+{
+    background-color: antiquewhite;
+    width: 300px;
+    height: 100px;
+    border: 2px black solid;
+}
+.leg
+{   
+    background-color: rgb(103, 147, 222);
+    width: 100px;
+    height: 300px;
+    border: 2px black solid;
+}

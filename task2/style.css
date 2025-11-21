@@ -1,0 +1,30 @@
+.text-right
+{
+    text-align:right;
+    
+}
+.text-center
+{
+    text-align: center;
+}
+.text-left
+{
+    text-align: left;
+}
+.text-success
+{
+    color: green;
+}
+.text-info
+{
+    color: cyan;
+}
+.text-key
+{
+    color:purple
+}
+.text-underline
+{
+    text-decoration: underline;
+    
+}
